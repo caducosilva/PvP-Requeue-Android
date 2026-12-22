@@ -1,0 +1,18 @@
+{
+  "_comentario": "Frases de interface das quais FlowRules.java depende. Mantenha sincronizado com FlowRules.java ao criar uma regra nova.",
+  "pt-br": [
+    "Batalhas disputadas", "Liga de Batalha GO", "Recompensas", "Recompensas básicas", "Recompensas premium",
+    "Escolha um nível de recompensa", "Escolha a sua liga", "Escolha a sua equipe", "Usar esta equipe",
+    "Você venceu", "Ótima tentativa", "Próxima batalha", "Resgatar", "Resgatar recompensas de ranque",
+    "Batalhar", "Vamos nessa", "Ascenda nos ranques", "Você atingiu um novo ranque",
+    "Quer se render e sair", "Sair da batalha", "Buscando oponente", "Batalha começando",
+    "Ataques ágeis", "Ataques carregados", "Poeira Estelar", "Aumentar poder", "Evoluir", "Capturar"
+  ],
+  "en-us": [
+    "Battles played", "GO Battle League", "Rewards", "Basic Rewards", "Premium Rewards",
+    "Choose a reward", "Choose your league", "Choose your party", "Use this party",
+    "You win", "Good effort", "Next Battle", "Claim", "Claim Rank Rewards",
+    "Battle", "Welcome to the GO Battle League", "Climb the ranks", "You reached rank",
+    "Finding opponent", "Battle starting", "Fast Attacks", "Charged Attacks", "Stardust", "Power Up", "Evolve", "Catch"
+  ]
+}

@@ -1,0 +1,29 @@
+# Build
+build/
+app/build/
+.gradle/
+*.class
+*.apk
+*.aab
+# Segredos e ambiente local
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.enc
+.env
+secrets/
+# Capturas e dados do aparelho
+*.png
+*.jpg
+logcat*.txt
+screenshots/
+captures/
+# PGSharp e terceiros
+pgs*.apk
+PGSharp*/
+# IDE
+.idea/
+*.iml
+.vscode/

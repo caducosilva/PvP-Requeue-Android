@@ -1,0 +1,11 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#41DFC3</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#111A21</item>
+        <item name="android:navigationBarColor">#111A21</item>
+        <item name="android:windowBackground">#111A21</item>
+    </style>
+    <string name="service_description">Exibe um painel flutuante somente no jogo e, quando ativado por você, reconhece menus entre partidas com OCR local. Usa captura de tela e toques autorizados. Não realiza ataques ou rendições.</string>
+</resources>
