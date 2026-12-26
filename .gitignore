@@ -27,3 +27,4 @@ PGSharp*/
 .idea/
 *.iml
 .vscode/
+!documentacao/imagens/*.png

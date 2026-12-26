@@ -1,3 +1,5 @@
+![PvP Requeue](documentacao/imagens/capa.png)
+
 # PvP Requeue Android
 
 Aplicativo Android independente que navega entre as partidas da Liga de Batalha GO no Pokémon GO (usado junto ao PGSharp) por reconhecimento de texto (OCR) e visual. O combate e a busca de adversário permanecem manuais. O aplicativo não altera o jogo nem o PGSharp, não precisa de root e não precisa de computador depois de instalado.
@@ -42,3 +44,10 @@ Detalhes, instalação e assinatura em [docs/BUILD_E_INSTALACAO.md](docs/BUILD_E
 ## Aviso
 
 Este projeto não é afiliado à Niantic, à Scopely nem ao PGSharp. Não contém código, APKs, chaves de licença nem textos proprietários de terceiros. Automação e modificações do jogo podem resultar em penalidades na conta, conforme as regras oficiais do Pokémon GO; o uso é de responsabilidade de quem instala.
+
+
+## Apoie
+
+Se ajudou, um Pix é bem-vindo: `f74458dc-2a36-49bd-9250-1cef4365ebb8`
+
+Feito por [Carlos Eduardo](https://github.com/caducosilva).
